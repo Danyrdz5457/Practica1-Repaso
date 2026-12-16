@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resumen de actividades</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <h1>Gestor de actividades escolares</h1>
+
+  <!-- Menu para ir a la otra pagina -->
+  <nav class="menu">
+    <a href="registro.html">Registro</a>
+    <a href="resumen.html" class="activo">Resumen</a>
+  </nav>
+
+  <!-- Tabla con todas las actividades registradas -->
+  <section class="tarjeta">
+    <h2>Mis actividades</h2>
+
+    <!-- Aqui se muestran los mensajes (errores o avisos) -->
+    <p id="mensaje"></p>
+
+    <!-- Este div deja mover la tabla de lado en pantallas chicas -->
+    <div class="contenedor-tabla">
+      <table>
+        <thead>
+          <tr>
+            <th>Actividad</th>
+            <th>Materia</th>
+            <th>Prioridad</th>
+            <th>Estado</th>
+            <th>Eliminar</th>
+          </tr>
+        </thead>
+        <!-- El JavaScript llena este espacio con las filas -->
+        <tbody id="cuerpoTabla"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script src="resumen.js"></script>
+</body>
+</html>

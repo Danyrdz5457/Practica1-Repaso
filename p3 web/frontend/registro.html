@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de actividades</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <h1>Gestor de actividades escolares</h1>
+
+  <!-- Menu para ir a la otra pagina -->
+  <nav class="menu">
+    <a href="registro.html" class="activo">Registro</a>
+    <a href="resumen.html">Resumen</a>
+  </nav>
+
+  <!-- Formulario para registrar una actividad -->
+  <section class="tarjeta">
+    <h2>Nueva actividad</h2>
+
+    <label for="nombre">Nombre de la actividad</label>
+    <input type="text" id="nombre" placeholder="Ejemplo: Tarea de probabilidad">
+
+    <label for="materia">Materia</label>
+    <input type="text" id="materia" placeholder="Ejemplo: Matematicas">
+
+    <label for="prioridad">Prioridad</label>
+    <select id="prioridad">
+      <option value="">Selecciona una prioridad</option>
+      <option value="Alta">Alta</option>
+      <option value="Media">Media</option>
+      <option value="Baja">Baja</option>
+    </select>
+
+    <!-- El estado siempre empieza en Pendiente, por eso no se puede cambiar aqui -->
+    <label for="estado">Estado</label>
+    <input type="text" id="estado" value="Pendiente" disabled>
+
+    <button id="btnRegistrar">Registrar</button>
+
+    <!-- Aqui se muestran los mensajes (errores o avisos) -->
+    <p id="mensaje"></p>
+  </section>
+
+  <script src="registro.js"></script>
+</body>
+</html>

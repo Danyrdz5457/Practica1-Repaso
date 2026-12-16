@@ -1,0 +1,162 @@
+/* Estilo general de toda la pagina */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f8;
+  margin: 0;
+  padding: 20px;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  color: #1d3b6f;
+}
+
+/* Las cajas blancas donde van el formulario y la tabla */
+.tarjeta {
+  background-color: white;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilo de los textos y cajas del formulario */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* La caja de estado esta bloqueada, por eso se ve gris */
+input:disabled {
+  background-color: #eee;
+}
+
+/* Botones */
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #2f6fdb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d54b0;
+}
+
+/* El boton de eliminar va en rojo */
+.btn-eliminar {
+  margin-top: 0;
+  padding: 6px 12px;
+  background-color: #d63a3a;
+}
+
+.btn-eliminar:hover {
+  background-color: #a82626;
+}
+
+/* Mensaje de error (rojo) y mensaje bueno (verde) */
+#mensaje {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.error {
+  color: #d63a3a;
+}
+
+.ok {
+  color: #1f8a3b;
+}
+
+/* Estilo de la tabla */
+.contenedor-tabla {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #1d3b6f;
+  color: white;
+}
+
+/* Colores de la prioridad */
+.prioridad-Alta {
+  color: #d63a3a;
+  font-weight: bold;
+}
+
+.prioridad-Media {
+  color: #c98a00;
+  font-weight: bold;
+}
+
+.prioridad-Baja {
+  color: #1f8a3b;
+  font-weight: bold;
+}
+
+/* En pantallas chicas (celular) la tarjeta ocupa menos espacio */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .tarjeta {
+    padding: 15px;
+  }
+}
+
+/* Menu para cambiar entre las dos paginas */
+.menu {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.menu a {
+  display: inline-block;
+  padding: 8px 20px;
+  margin: 0 4px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #1d3b6f;
+  font-weight: bold;
+  background-color: white;
+  border: 1px solid #bbb;
+}
+.menu a:hover {
+  background-color: #e3ebfa;
+}
+/* La pagina donde estamos se pinta de azul */
+.menu a.activo {
+  background-color: #2f6fdb;
+  border-color: #2f6fdb;
+  color: white;
+}
